@@ -1,0 +1,5 @@
+- As the user, I should be able to click on a panic button while on any interface after logging in, which will take me to the emergency protocol interface.
+- As the user, I should be able to click on a profile icon, that will allow me to have user settings and the ability to change profile image, password, and general user settings.
+- As the user, while on the schedule interface, I should be able to see a weekly dated calendar with upcoming assessments.
+- As the user, while on the dashboard I should have access to a different calendar view that has a daily dated view of upcoming events.
+- As an admin, I should have a separate system that can not be accessed from the student application, so that I can give assessments and placements for students.
