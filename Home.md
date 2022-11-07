@@ -10,3 +10,6 @@ The purpose of the application is to provide students with a user-friendly platf
 
 ### Admin Access Website :computer:  
 The purpose of the website is to provide a User Interface that will allow an administrator to manage records in the database, manage users, and add or remove emergency protocols. The admin will be able to add, delete and update users, protocols, and schedules from the website. The admin will be the only user with access to the website.
+
+## Kanban Board
+[Kanban Board](https://github.com/orgs/Software-Design-2022/projects/6/views/1)
